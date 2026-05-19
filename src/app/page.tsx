@@ -158,6 +158,7 @@ export default function LandingPage() {
       description="Please note: All product purchases are processed through our trusted vendor websites. By clicking the purchase links on our product pages, you will be redirected to the secure checkout environment of our verified partners."
       tag="Legal Notice"
       buttons={[]}
+      background={{ variant: "plain" }}
       useInvertedBackground={true}
     />
   </div>
