@@ -79,10 +79,10 @@ export default function LandingPage() {
       gridVariant="four-items-2x2-equal-grid"
       useInvertedBackground={false}
       products={[
-        { id: "p1", name: "Baccarats Rouge 540", price: "Request Price", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tdhhur&_wi=2" },
-        { id: "p2", name: "AirPods Max 1:1", price: "Request Price", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dpksvv&_wi=2" },
-        { id: "p3", name: "Hellstar Streetwear", price: "Request Price", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=niaiu2&_wi=2" },
-        { id: "p4", name: "Rayban Meta Gen 2", price: "Request Price", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=h4zw40" },
+        { id: "p1", name: "Baccarats Rouge 540", price: "Vendor Site", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tdhhur&_wi=2", priceButtonProps: { href: "https://vendor-site.example/baccarat" } },
+        { id: "p2", name: "AirPods Max 1:1", price: "Vendor Site", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dpksvv&_wi=2", priceButtonProps: { href: "https://vendor-site.example/airpods" } },
+        { id: "p3", name: "Hellstar Streetwear", price: "Vendor Site", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=niaiu2&_wi=2", priceButtonProps: { href: "https://vendor-site.example/hellstar" } },
+        { id: "p4", name: "Rayban Meta Gen 2", price: "Vendor Site", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=h4zw40", priceButtonProps: { href: "https://vendor-site.example/rayban" } },
         { id: "p5", name: "Bape Collection", price: "Request Price", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=j7vt2x" },
         { id: "p6", name: "Luxury Fragrance Kit", price: "Request Price", imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=0azrqr" }
       ]}
@@ -152,6 +152,16 @@ export default function LandingPage() {
     />
   </div>
 
+  <div id="disclaimer" data-section="disclaimer">
+    <ContactCTA
+      title="Ordering Information"
+      description="Please note: All product purchases are processed through our trusted vendor websites. By clicking the purchase links on our product pages, you will be redirected to the secure checkout environment of our verified partners."
+      tag="Legal Notice"
+      buttons={[]}
+      useInvertedBackground={true}
+    />
+  </div>
+
   <div id="contact" data-section="contact">
       <ContactCTA
       useInvertedBackground={false}
@@ -181,7 +191,7 @@ export default function LandingPage() {
         {
           title: "Legal",          items: [
             { label: "Privacy Policy", href: "#" },
-            { label: "Disclaimer", href: "#contact" }
+            { label: "Disclaimer", href: "#disclaimer" }
           ]
         }
       ]}
