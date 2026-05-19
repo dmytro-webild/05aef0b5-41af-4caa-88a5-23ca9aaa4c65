@@ -101,19 +101,19 @@ export default function LandingPage() {
         {
           title: "1:1 Quality Assurance",
           description: "Every item is rigorously inspected to ensure perfect parity with original luxury counterparts.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tdhhur",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tdhhur&_wi=1",
           imageAlt: "Quality check symbol",
         },
         {
           title: "Secure US Shipping",
           description: "Fast domestic shipping from US warehouses, arriving within 3-5 business days.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dpksvv",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dpksvv&_wi=1",
           imageAlt: "Shipping logistics",
         },
         {
           title: "Complete Sets",
           description: "Items arrive with authentic packaging, receipts, and accessories as noted per vendor.",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=niaiu2",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=niaiu2&_wi=1",
           imageAlt: "Premium packaging",
         },
       ]}
@@ -133,19 +133,19 @@ export default function LandingPage() {
           id: "p1",
           name: "Baccarats Rouge 540",
           price: "Request Price",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tdhhur",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=tdhhur&_wi=2",
         },
         {
           id: "p2",
           name: "AirPods Max 1:1",
           price: "Request Price",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dpksvv",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=dpksvv&_wi=2",
         },
         {
           id: "p3",
           name: "Hellstar Streetwear",
           price: "Request Price",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=niaiu2",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/default/no-image.jpg?id=niaiu2&_wi=2",
         },
         {
           id: "p4",
